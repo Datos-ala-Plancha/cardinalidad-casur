@@ -1,0 +1,42 @@
+================================================================================
+REPORTE DE CONSOLIDACIÓN DE CATEGORÍAS - ML
+================================================================================
+
+📊 RESUMEN:
+   Categorías originales: 73
+   Categorías nuevas: 61
+   Reducción: 12 (16.4%)
+
+📋 SUGERENCIAS DE CONSOLIDACIÓN (13 categorías a fusionar):
+--------------------------------------------------------------------------------
+   • Acreedores → Acreedores varios (1 activos)
+   • Comunicaciones → Comunicaciones Oficiales (1 activos)
+   • Comunicaciones Enviadas Consecutivas de la Oficina Asesora Jurídica → Memorandos  Enviadas Consecutivas de la Oficina Asesora Jurídica (1 activos)
+   • Comunicaciones Recibidas por la oficina Asesora Jurídica → Memorandos  Enviadas Consecutivas de la Oficina Asesora Jurídica (1 activos)
+   • Conciliaciones Bancarias → Conciliaciones (1 activos)
+   • Convenios → convenios (1 activos)
+   • Informes → Informe (17 activos)
+   • Listados → Listado (1 activos)
+   • Memorandos Recibidas por la oficina Asesora Jurídica → Comunicaciones Recibidas por la oficina Asesora Jurídica (1 activos)
+   • Plan → Planes (1 activos)
+   • Procedimientos y proceso de la Oficina Asesora Jurídica → Memorandos  Enviadas Consecutivas de la Oficina Asesora Jurídica (1 activos)
+   • Solicitud de Recursos para Pago Nómina → Orden de Pago (1 activos)
+   • Suite Visión Empresarial para el usos de la Oficina Asesora Jurídica → Memorandos  Enviadas Consecutivas de la Oficina Asesora Jurídica (1 activos)
+
+📈 TOP 15 CATEGORÍAS DESPUÉS DE CONSOLIDACIÓN:
+--------------------------------------------------------------------------------
+    1. Comunicaciones Oficiales: 87 (32.0%)
+    2. Informe: 48 (17.6%)
+    3. Procedimientos: 27 (9.9%)
+    4. Acciones Constitucionales: 11 (4.0%)
+    5. Software: 6 (2.2%)
+    6. Memorandos  Enviadas Consecutivas de la Oficina Asesora Jurídica: 5 (1.8%)
+    7. Conciliaciones: 4 (1.5%)
+    8. Base de Datos: 4 (1.5%)
+    9. Planes: 4 (1.5%)
+   10. Inventarios: 3 (1.1%)
+   11. Peticiones, Quejas Reclamos y Soluciones: 3 (1.1%)
+   12. Contratos: 3 (1.1%)
+   13. Actas: 3 (1.1%)
+   14. Estudios Técnicos: 3 (1.1%)
+   15. Listado: 3 (1.1%)

@@ -1,0 +1,34 @@
+# Configuración del Proyecto CARDINALIDAD - CASUR
+# ============================================
+
+paths:
+  data: "data"
+  processed: "data/processed"
+  raw: "data/raw"
+  models: "models"
+  scripts: "scripts"
+  app: "app"
+
+files:
+  input: "Registro_Activos_de_Informacion_Casur_limpio.csv"
+  mapping: "mapeo_consolidacion_ml.csv"
+  report: "informe_consolidacion_ml.txt"
+  validation_report: "validacion_consolidacion.txt"
+  dataset_consolidado: "dataset_consolidado_ml.csv"
+  dataset_validado: "dataset_consolidado_validado.csv"
+
+ml:
+  n_clusters_default: 12
+  similarity_threshold: 0.2
+  max_features_tfidf: 500
+  ngram_range_tfidf: [1, 2]
+  embedding_method: "tfidf"  # "tfidf" o "sentence"
+
+app:
+  title: "Dashboard CASUR ML"
+  layout: "wide"
+  page_icon: "📊"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

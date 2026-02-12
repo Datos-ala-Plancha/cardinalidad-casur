@@ -1,0 +1,52 @@
+================================================================================
+REPORTE DE VALIDACIÓN DE CONSOLIDACIÓN - ML
+Fecha: 2026-02-03 09:01:32
+================================================================================
+============================================================
+1. VALIDACIÓN DE NO PÉRDIDA DE ACTIVOS
+============================================================
+   Activos originales: 272
+   ✅ No se perdieron activos
+   Activos después de consolidación: 272
+
+============================================================
+2. VALIDACIÓN DE CONSISTENCIA DE CATEGORÍAS
+============================================================
+   Categorías originales: 73
+   Categorías consolidadas: 61
+   Reducción: 12 (16.4%)
+   ✅ Reducción de categorías lograda
+   ⚠️ 211 categorías repetidas (esperado)
+
+============================================================
+3. VALIDACIÓN DE DISTRIBUCIÓN POR PROCESO
+============================================================
+   Promedio categorías/proceso (original): 7.0
+   Promedio categorías/proceso (consolidado): 6.6
+   ✅ Reducción de categorías por proceso lograda
+
+============================================================
+4. VALIDACIÓN DE CALIDAD DEL MAPEO
+============================================================
+   Categorías a fusionar: 13
+   Categorías destino únicas: 10
+   Fusiones múltiples detectadas: 1
+      → Memorandos  Enviadas Consecutivas de la Oficina Asesora Jurídica: 4 categorías
+
+============================================================
+5. VALIDACIÓN DE CATEGORÍAS VÍAS
+============================================================
+   ✅ No hay categorías vacías
+
+============================================================
+6. PUNTUACIÓN DE CALIDAD GENERAL
+============================================================
+   ✅ Puntuación: 100/100 - EXCELENTE
+
+⚠️ ADVERTENCIAS:
+      ⚠️ Categorías destino con múltiples fusiones
+
+================================================================================
+RESUMEN FINAL
+================================================================================
+✅ VALIDACIÓN PASADA - Consolidación lista para aplicar
